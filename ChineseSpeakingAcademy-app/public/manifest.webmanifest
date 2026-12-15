@@ -1,0 +1,10 @@
+{
+  "name": "Chinese Speaking Academy",
+  "short_name": "Chinese Academy",
+  "lang": "th",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#b91c1c",
+  "icons": []
+}
